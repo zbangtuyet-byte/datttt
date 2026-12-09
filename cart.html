@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng | Monster Burger</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <nav>
+            <div class="logo">
+                <a href="index.html"><img src="image/logo.png" alt="Monster Burger"></a>
+            </div>
+
+            <input type="checkbox" id="nav-toggle" hidden>
+            <label for="nav-toggle" class="hamburger">&#9776;</label>
+
+            <div class="menu">
+                <ul>
+                    <li><a href="index.html">TRANG CHỦ</a></li>
+                    <li><a href="cart.html">GIỎ HÀNG</a></li>
+                    <li>
+                        <a href="sanpham.html">SẢN PHẨM</a>
+                        <ul>
+                            <li><a href="sanpham.html?loai=BurgerBo">Burger Bò</a></li>
+                            <li><a href="sanpham.html?loai=BurgerGa">Burger Gà</a></li>
+                            <li><a href="sanpham.html?loai=BurgerHS">Burger Hải Sản</a></li>
+                            <li><a href="sanpham.html?loai=BurgerChay">Burger Healthy</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="gioithieu.html">GIỚI THIỆU</a></li>
+                    <li><a href="tintuc.html">TIN TỨC</a></li>
+                    <li><a href="lienhe.html">LIÊN HỆ</a></li>
+                    <li><a href="#" id="menuLogin">ĐĂNG NHẬP</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="row">
+            <h1>THÔNG TIN GIỎ HÀNG</h1>
+        </div>
+
+        <div class="bang-cuon">
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>STT</th>
+                        <th>TÊN SẢN PHẨM</th>
+                        <th>HÌNH</th>
+                        <th>SỐ LƯỢNG</th>
+                        <th>ĐƠN GIÁ</th>
+                        <th>THÀNH TIỀN</th>
+                        <th>THAO TÁC</th>
+                    </tr>
+                </thead>
+                <tbody id="addCart"></tbody>
+                <tfoot>
+                    <tr>
+                        <td>Tổng thành tiền</td>
+                        <td colspan="5" id="tongtien"></td>
+                        <td>Thanh toán</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+
+        <div class="giua">
+            <a class="nut-phu" href="sanpham.html">← Tiếp tục mua hàng</a>
+        </div>
+
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <h2>MONSTER BURGER</h2>
+                    <p>Cắn một miếng — ngon hết ý!</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Khám phá</h3>
+                    <ul>
+                        <li><a href="gioithieu.html">Giới thiệu</a></li>
+                        <li><a href="sanpham.html">Thực đơn burger</a></li>
+                        <li><a href="index.html">Ưu đãi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Hỗ trợ</h3>
+                    <ul>
+                        <li><a href="cart.html">Giỏ hàng</a></li>
+                        <li><a href="index.html">Hướng dẫn đặt món</a></li>
+                        <li><a href="lienhe.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer-bottom">© 2026 Monster Burger</p>
+        </footer>
+    </div>
+
+    <script src="js/ds.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/shop.js"></script>
+
+</body>
+
+</html>
